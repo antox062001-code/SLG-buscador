@@ -1,10 +1,8 @@
 import discord
 import os
 from discord import app_commands
-from dotenv import load_dotenv
 
 # Cargar variables desde el archivo .env
-load_dotenv()
 TOKEN = os.getenv("TOKEN")
 
 # Configurar intents
